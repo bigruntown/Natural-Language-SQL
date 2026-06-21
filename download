@@ -1,0 +1,13 @@
+# Secrets — never commit your API key
+.env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS
+.DS_Store
+chinook.db
